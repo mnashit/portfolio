@@ -1,0 +1,258 @@
+/* Rang aur Font ki Setting */
+:root {
+    --black: #000000;
+    --white: #ffffff;
+    --neon-green: #50fa7b;
+}
+
+body {
+    margin: 0;
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+/* --- SOCIAL DOCK (RIGHT SIDE LIST) --- */
+.social-dock {
+    position: fixed;
+    right: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    background: transparent;
+    border: none;
+    padding: 10px;
+    z-index: 1000;
+}
+
+.social-dock a {
+    color: var(--neon-green);
+    font-size: 2.2rem;
+    transition: 0.3s ease;
+    text-decoration: none;
+}
+
+.social-dock a:hover {
+    color: var(--white);
+    transform: scale(1.2);
+}
+
+/* --- HOME PAGE CSS --- */
+.hero-screen {
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-frame {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid var(--neon-green);
+    box-shadow: 0 0 20px rgba(80, 250, 123, 0.3);
+}
+
+.circle-profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.glitch-name { font-size: 3.5rem; margin: 0; letter-spacing: 2px; }
+.vibe-line { color: var(--neon-green); font-size: 1.2rem; margin-top: 10px; }
+
+.main-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: var(--neon-green);
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+}
+
+.content-area { 
+    max-width: 1100px; 
+    margin: auto; 
+    padding: 40px; 
+    text-align: center; 
+}
+
+.cards-grid { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 30px; 
+    margin-top: 40px;
+    padding-right: 80px; 
+}
+
+.feature-card {
+    background: #0a0a0a;
+    padding: 30px;
+    border: 1px solid #222;
+    border-radius: 15px;
+    text-align: left;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.feature-card:hover { border-color: var(--neon-green); transform: translateY(-5px); }
+.card-top-icon { font-size: 2.5rem; color: var(--neon-green); margin-bottom: 20px; display: block; }
+
+.action-button {
+    display: inline-block;
+    margin-top: auto;
+    padding: 10px 20px;
+    border: 2px solid var(--white);
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* --- GAME BUTTONS FIX --- */
+.game-links-stack { 
+    display: flex; 
+    flex-direction: column; /* Buttons ko ek ke niche ek kiya */
+    gap: 12px; 
+    margin-top: 15px; 
+    width: 100%; /* Card ki puri width use hogi */
+}
+
+.game-btn {
+    background: #111;
+    color: var(--neon-green);
+    text-decoration: none;
+    padding: 12px;
+    border: 1px solid #333;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    word-break: break-all; /* Agar naam bada ho toh break ho jaye */
+}
+
+.game-btn:hover { background: var(--neon-green); color: #000; }
+
+/* --- ABOUT PAGE CSS --- */
+.about-page {
+    background: #000;
+    color: #fff;
+    line-height: 1.6;
+}
+
+.back-nav {
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    background: rgba(0,0,0,0.8);
+    z-index: 100;
+}
+
+.back-btn {
+    color: #50fa7b;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.about-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+    padding-right: 100px; 
+}
+
+.image-scroll-zone {
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.square-frame {
+    width: 220px;
+    height: 220px;
+    border: 4px solid #50fa7b;
+    border-radius: 50%; 
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(80, 250, 123, 0.4);
+}
+
+.about-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.section-title {
+    color: #50fa7b;
+    font-size: 1.8rem;
+    margin-top: 40px;
+    letter-spacing: 2px;
+    border-bottom: 1px solid #222;
+    padding-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.bio-text p {
+    font-size: 1.1rem;
+    margin: 20px 0;
+    color: #ccc;
+    text-align: justify;
+}
+
+.personal-details {
+    margin-top: 30px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.legendary-zone {
+    margin-top: 60px;
+    padding: 30px;
+    border-top: 1px solid #333;
+    padding-bottom: 150px; 
+}
+
+.legendary-line {
+    font-size: 1.5rem;
+    font-style: italic;
+    color: #50fa7b;
+    font-family: 'Georgia', serif;
+}
+
+/* Mobile setting */
+@media (max-width: 768px) {
+    .cards-grid { grid-template-columns: 1fr; padding-right: 20px; }
+    .social-dock { 
+        position: relative; 
+        flex-direction: row; 
+        justify-content: center; 
+        right: 0; 
+        top: 0; 
+        transform: none; 
+        margin-bottom: 50px;
+    }
+    .square-frame { width: 180px; height: 180px; }
+}
